@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riz Cheatcodes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 15px; width: 100%;">
+    
+    <h1 style="margin: 0;">Riz Cheatcodes</h1>
+    
+    <input type="text" id="search-input" placeholder="Search code blocks (e.g., button, flex)..." 
+           style="flex-grow: 1; max-width: 600px; padding: 12px 20px; font-size: 1rem; border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.1); background-color: rgba(255, 255, 255, 0.05); color: #ffffff; outline: none; font-family: sans-serif; margin: 0;">
+    
+    <div style="display: flex; align-items: center; gap: 10px;">
+        <button id="btn-html" class="nav-btn active" onclick="switchPage('html')">HTML</button>
+        <button id="btn-css" class="nav-btn" onclick="switchPage('css')">CSS</button>
+        <button id="btn-js" class="nav-btn" onclick="switchPage('js')">JS</button>
+    </div>
+
+</div>
+    </nav>
+
+    <!-- Main Content Vault -->
+    <main class="container">
+      <div id="cheatcode-render">
+        <!-- JavaScript will inject the code blocks here -->
+      </div>
+    </main>
+
+    <!-- Personalized Footer -->
+    <footer class="footer">
+      <p>© 2026 Crafted by Rizza Mae Señara • Pure Code, No Fluff.</p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
+
